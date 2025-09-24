@@ -1,0 +1,59 @@
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.box, .box2, .box3, .box4 {
+    width: 100px;
+    height: 100px;
+    background-color: #3498db;
+    border-radius: 10px;
+    animation: bounce 2s infinite;
+}
+
+.box2 {
+    background-color: #e74c3c;
+    animation-delay: 0.2s;
+}
+
+.box3 {
+    background-color: #f1c40f;
+    animation-delay: 0.4s;
+}
+
+.box4 {
+    background-color: #2ecc71;
+    animation-delay: 0.6s;
+}
+
+.box5 {
+    background-color: #9b59b6;
+    animation-delay: 0.8s;
+}
+
+.box6 {
+    background-color: #34495e;
+    animation-delay: 1s;
+}
+
+.box7 {
+    background-color: #16a085;
+    animation-delay: 1.2s;
+}
+
+.box8 {
+    background-color: #2980b9;
+    animation-delay: 1.4s;
+}
+
+@keyframes bounce {
+    0%,100%{
+        transform: translateY(20px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
