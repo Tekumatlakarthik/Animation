@@ -1,59 +1,60 @@
-.container {
+body {
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.animation-container {
+    width: 300px;
+    height: 50px;
     display: flex;
     justify-content: space-around;
     align-items: center;
-    height: 100vh;
-    background-color: #f0f0f0;
 }
 
-.box, .box2, .box3, .box4 {
-    width: 100px;
-    height: 100px;
-    background-color: #3498db;
-    border-radius: 10px;
-    animation: bounce 2s infinite;
+.circle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    transform: scale(0.5); /* Start with a smaller scale */
+    animation: moveCircles 4s infinite ease-in-out;
 }
 
-.box2 {
-    background-color: #e74c3c;
+/* Specific colors for each circle */
+.circle-1 {
+    background-color: #8B0000; /* Dark Red */
+    animation-delay: 0s;
+}
+
+.circle-2 {
+    background-color: #ff6347; /* Tomato */
     animation-delay: 0.2s;
 }
 
-.box3 {
-    background-color: #f1c40f;
+.circle-3 {
+    background-color: #90ee90; /* Light Green */
     animation-delay: 0.4s;
 }
 
-.box4 {
-    background-color: #2ecc71;
+.circle-4 {
+    background-color: #87ceeb; /* Sky Blue */
     animation-delay: 0.6s;
 }
 
-.box5 {
-    background-color: #9b59b6;
+.circle-5 {
+    background-color: #f08080; /* Light Coral */
     animation-delay: 0.8s;
 }
 
-.box6 {
-    background-color: #34495e;
-    animation-delay: 1s;
-}
-
-.box7 {
-    background-color: #16a085;
-    animation-delay: 1.2s;
-}
-
-.box8 {
-    background-color: #2980b9;
-    animation-delay: 1.4s;
-}
-
-@keyframes bounce {
-    0%,100%{
-        transform: translateY(20px);
+/* Keyframe animation for the movement */
+@keyframes moveCircles {
+    0%, 100% {
+        transform: translateX(-100px) scale(0.5);
     }
     50% {
-        transform: translateY(-20px);
+        transform: translateX(100px) scale(1.2);
     }
 }
